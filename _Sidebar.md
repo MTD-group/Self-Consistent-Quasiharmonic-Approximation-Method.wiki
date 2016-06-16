@@ -1,0 +1,1 @@
+The source code and related materials are fully available right now.
